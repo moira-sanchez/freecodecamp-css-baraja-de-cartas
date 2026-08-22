@@ -1,0 +1,65 @@
+body {
+    background-color: #00512C;
+}
+
+#playing-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+header {
+    padding: 2rem;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 4rem;
+    text-shadow: 0 5px 8px black;
+}
+.card {
+    width: 250px;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 1rem;
+    color: rgb(22, 75, 110);
+    box-shadow:  0 5px 8px black;
+}
+
+.left {
+    align-self: flex-start;
+    font-size: 30px;
+}
+
+.middle {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    font-size: 100px;
+}
+
+.right {
+    align-self: flex-end;
+    font-size: 30px;
+    transform: rotate(180deg);
+}
+
+.left, .right {
+    font-weight: 600;
+}
+
+p {
+    margin: 5px; /*espacio entre los caracteres de espada*/
+}
+
+
+/*posición de los simbolos*/
+.inverso {
+    transform: rotate(180deg);
+}
